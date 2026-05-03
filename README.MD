@@ -25,6 +25,26 @@ Aplicação web para acompanhar o tempo gasto em atividades diárias, organizar 
 
 ---
 
+## 📸 Screenshots
+
+| Dashboard | Hábitos |
+|---|---|
+| ![Dashboard](screenshots/dashboard.png) | ![Hábitos](screenshots/habits.png) |
+
+| Atividades | Timer |
+|---|---|
+| ![Atividades](screenshots/activities.png) | ![Timer](screenshots/timer.png) |
+
+| Relatórios | Insights |
+|---|---|
+| ![Relatórios](screenshots/reports.png) | ![Insights](screenshots/insights.png) |
+
+| Configurações |
+|---|
+| ![Configurações](screenshots/settings.png) |
+
+---
+
 ## 🛠️ Stack
 
 | Camada | Tecnologia |
