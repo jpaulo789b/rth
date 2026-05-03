@@ -26,6 +26,17 @@ export type HabitColor =
   | 'teal'
   | 'orange';
 
+export const HABIT_COLORS: HabitColor[] = [
+  'indigo',
+  'emerald',
+  'rose',
+  'amber',
+  'sky',
+  'violet',
+  'teal',
+  'orange',
+];
+
 export interface HabitFormInput {
   name: string;
   description: string;

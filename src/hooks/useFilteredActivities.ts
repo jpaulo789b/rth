@@ -2,7 +2,17 @@ import { useMemo } from 'react';
 import { useActivityStore } from '@/stores';
 import type { Activity } from '@/types';
 import { getRangeForPeriod, isWithin } from '@/utils/date';
-import type { ActivityFiltersValue } from '@/components/activities/ActivityFilters';
+import type { Period } from '@/utils/date';
+import type {
+  ActivityFiltersValue,
+  FilterPeriod,
+} from '@/components/activities/ActivityFilters';
+
+const PERIOD_MAP: Record<Exclude<FilterPeriod, 'all'>, Period> = {
+  today: 'day',
+  week: 'week',
+  month: 'month',
+};
 
 /**
  * Filtra e ordena atividades segundo o estado de filtros.
@@ -17,7 +27,9 @@ export function useFilteredActivities(filters: ActivityFiltersValue): Activity[]
 
   return useMemo(() => {
     const range =
-      filters.period === 'all' ? null : getRangeForPeriod(filters.period);
+      filters.period === 'all'
+        ? null
+        : getRangeForPeriod(PERIOD_MAP[filters.period]);
     const search = filters.search.trim().toLowerCase();
 
     const filtered = activities.filter((a) => {
